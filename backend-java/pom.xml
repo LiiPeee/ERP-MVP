@@ -44,7 +44,7 @@
         <openapi-generator.version>7.27.0</openapi-generator.version>
         <jacoco-maven-plugin.version>0.8.16</jacoco-maven-plugin.version>
         <coverage.minimum.branch>0.90</coverage.minimum.branch>
-        <dependency-check-maven.version>13.0.0</dependency-check-maven.version>
+        <dependency-check-maven.version>13.1.0</dependency-check-maven.version>
         <dependency-check.fail-on-cvss>7</dependency-check.fail-on-cvss>
     </properties>
 
